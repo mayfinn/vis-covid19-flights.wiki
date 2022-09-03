@@ -1,4 +1,4 @@
-# Basic Info
+## Basic Info
 
 Project in the module
 
@@ -20,47 +20,50 @@ Flugverhalten während der Corona Pandemie
 PROJECT URL
 
 
-# Background and Motivation
+## Background and Motivation
 
-# Related Work (?)
+## Related Work (?)
 
-# Project Objectives and Goals
+## Project Objectives and Goals
 Provide the primary questions you are trying to answer with your visualisation.
 What would you like to learn and accomplish? List the benefits.
 
-# Tasks
+## Tasks
 Describe in detail which data manipulations (sort, filter,..) and visual
 manipulations (zoom, selection,...) you would want to implement and how these
 support the goals.
 
-# Data
+## Data
 From where and how are you collecting your data? If appropriate, provide a link
 to your data sources. \
 
 - COVID-19 Data:
 - Flugverhalten (EU & EWR):
 
-#Data Processing
+## Data Processing
 Do you expect to do substantial data cleanup? What quantities do you plan to
 derive from your data? How would data processing be implemented?
 
-# Visualisation Design
+## Visualisation Design
 
-# Must-Have Features
+## Must-Have Features
 
-# Optional Features
+## Optional Features
 
-# Project Schedule
+## Project Schedule
 Make sure that you plan your work so that you can avoid a big
 rush right before the final project deadline, and delegate different
 modules and responsibilities among your team members. Write
 your schedule in terms of weekly deadlines.
 
-# Implementation details
+## Implementation details
 List what tools/frameworks you used to implement your interactive
 visualisation. List the difficulties you encountered. List which of
 the desired features are implemented and which are missing.
 
-# Work Breakdown Structure
+## Work Breakdown Structure
 (e.g. matrix) with a statement which project member did which
 part of the structure to what extend.
+
+---
+Umfang: ~3-4 pages of text, ~5-6 pages of sketches and images with explanation
