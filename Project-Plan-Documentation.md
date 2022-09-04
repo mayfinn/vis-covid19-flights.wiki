@@ -73,7 +73,12 @@ Eine Timeline mit einem Range Slider stellt das letzte Must-Have Feature dar. Da
 
 
 ## Optional Features
-Ein Onboarding ist für unseren Projektkontext sinnvoll, jedoch optional. Das Onboarding könnte potenziell dabei helfen, ein
+Ein Onboarding ist für unseren Projektkontext sinnvoll aber optional. Das Onboarding kann potenziell dabei helfen, ein komplexes Chord Diagramm mit mehreren Elementen schneller und besser zu verstehen. Dies würde durch eine interaktive Anleitung, die den Betrachter:innen Schritt für Schritt durch alle implementierten Elemente leitet und erklärt, realisiert werden. \
+(+ Tooltip beim Hovern)
+In Anbetracht der begrenzten Zeit ist sollte der Scope des Projekts festgelegt werden. 
+.
+.
+.
 
 ## Project Schedule
 _Make sure that you plan your work so that you can avoid a big_
