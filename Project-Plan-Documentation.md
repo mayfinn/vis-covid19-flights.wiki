@@ -25,13 +25,19 @@ PROJECT URL
 ## Related Work (?)
 
 ## Project Objectives and Goals
-Provide the primary questions you are trying to answer with your visualisation.
-What would you like to learn and accomplish? List the benefits.
+_Provide the primary questions you are trying to answer with your visualisation._
+_What would you like to learn and accomplish? List the benefits._
+
+Wie hat die COVID-19 Pandemie das europäische Flugverhalten beeinflusst? Das Ziel unseres Projektes ist es, den Zusammenhang zwischen der Höhe der COVID-19 Fallzahlen, einflussreichen COVID-19 Events und der Flugzahlen durch unsere Visualisierung dazustellen. Bereits aufgezeichnete Daten sollen folglich durch die visuelle Darstellung analysiert und mit den Betrachter:innen kommuniziert werden. Mit interaktiven Elementen streben wir zudem an, die Entwicklung der Daten durch Storytelling zu anschaulich und interessant vermitteln.
+
+Mit dem Projekt möchten wir die Learnings aus dem Modul **Visualisation** vertiefen und erweitern. Erlernte Design Prinzipien und Kriterien sollen in einem selbstständigen Projekt angewandt werden und..
+Des Weiteren soll auch die Fähigkeit angeeignet werden, mehrere Daten und Visualisierungen in einer Darstellung miteinander zu vereinen.
 
 ## Tasks
-Describe in detail which data manipulations (sort, filter,..) and visual
-manipulations (zoom, selection,...) you would want to implement and how these
-support the goals. \
+_Describe in detail which data manipulations (sort, filter,..) and visual_
+_manipulations (zoom, selection,...) you would want to implement and how these_
+_support the goals. _
+
 
 **Data Manipulation**
 
