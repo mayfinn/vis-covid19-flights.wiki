@@ -29,6 +29,9 @@ Provide the primary questions you are trying to answer with your visualisation.
 What would you like to learn and accomplish? List the benefits.
 
 ## Tasks
+**Data Manipulation**
+
+**Visual Manipulation**
 Describe in detail which data manipulations (sort, filter,..) and visual
 manipulations (zoom, selection,...) you would want to implement and how these
 support the goals.
@@ -50,7 +53,7 @@ derive from your data? How would data processing be implemented?
 Das zentrale Feature in unserem Projekt war insbesondere die visuelle Darstellung des Flugverhaltens der EU- und EUW-Länder in Zusammenhang mit der COVID-19 Pandemie. Die visuelle Darstellung besteht aus drei separaten Bausteinen:  
 - Die Darstellung des Flugverhaltens während der COVID-19 Pandemie aller EU- und EUW-Länder
 - Die Darstellung der COVID-19 Fallzahlen in den jeweiligen Ländern
-- Eine Timeline die zur Navigation zwischen den Zeiträumen dient
+- Eine Timeline die zur Navigation zwischen den Zeiträumen dient 
 
 
 ## Optional Features
