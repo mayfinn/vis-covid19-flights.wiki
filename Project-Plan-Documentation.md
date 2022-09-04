@@ -47,14 +47,23 @@ derive from your data? How would data processing be implemented?
 ## Visualisation Design
 
 ## Must-Have Features
+Das zentrale Feature in unserem Projekt war insbesondere die visuelle Darstellung des Flugverhaltens der EU- und EUW-Länder in Zusammenhang mit der COVID-19 Pandemie. Die visuelle Darstellung besteht aus drei separaten Bausteinen:  
+- Die Darstellung des Flugverhaltens während der COVID-19 Pandemie aller EU- und EUW-Länder
+- Die Darstellung der COVID-19 Fallzahlen in den jeweiligen Ländern
+- Eine Timeline die zur Navigation zwischen den Zeiträumen dient
+
 
 ## Optional Features
+Optionale Features in unserem Projekt  
+
 
 ## Project Schedule
 Make sure that you plan your work so that you can avoid a big
 rush right before the final project deadline, and delegate different
 modules and responsibilities among your team members. Write
 your schedule in terms of weekly deadlines.
+
+<img width="439" alt="timeline_vi_flugverkehr" src="https://user-images.githubusercontent.com/56262612/188312908-9cd80ade-0d7f-4257-a222-3949e1fa641b.png">
 
 ## Implementation details
 List what tools/frameworks you used to implement your interactive
