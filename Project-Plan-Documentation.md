@@ -126,4 +126,5 @@ _part of the structure to what extend._
 Umfang: ~3-4 pages of text, ~5-6 pages of sketches and images with explanation
 To-Dos: 
 - [ ] Bilder & Skizzen hinzufügen und erklären
-- [ ] Notion checken: was fehlt noch? 
+- [ ] Notion checken: was fehlt 
+- [ ] mehr begründen
