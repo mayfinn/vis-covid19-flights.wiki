@@ -65,7 +65,7 @@ _derive from your data? How would data processing be implemented?_
 ## Must-Have Features
 Das zentrale Feature in unserem Projekt war insbesondere die visuelle Darstellung des Flugverhaltens der EU- und EUW-Länder in Zusammenhang mit der COVID-19 Pandemie. Die visuelle Darstellung besteht aus drei separaten Bausteinen Diese Bausteine werden jeweils als individuelle Features implementiert:  
 - **Die Darstellung des Flugverhaltens während der COVID-19 Pandemie aller EU- und EUW-Länder**\
-Das Flugverhalten der Länder soll durch ein Chord Diagramm visualisiert werden. Für eine erhöhte Übersichtlichkeit, sollte den einzelnen Ländern individuelle Farbtöne zugewiesen werden. Weitere Features wurde in [Tasks](https://github.com/finnge/vis-covid19-flights/wiki/Project-Plan-Documentation/_edit#tasks) erläutert.
+Das Flugverhalten der Länder soll durch ein Chord Diagramm visualisiert werden. Für eine erhöhte Übersichtlichkeit, sollte den einzelnen Ländern individuelle Farbtöne zugewiesen werden. Weitere Features wurde in [Tasks](https://github.com/finnge/vis-covid19-flights/wiki/Project-Plan-Documentation#tasks) erläutert.
 - **Die Darstellung der COVID-19 Fallzahlen in den jeweiligen Ländern**\
 Für die Darstellung der COVID-19 Fallzahlen sollen Balkendiagramme um das Chord Diagramm platziert werden. Ein Balken entspricht hierbei einem Land. Zudem sollen horizontale Gitternetzlinien zur besseren Orientierung implementiert werden.
 - **Eine Timeline, die zur Navigation zwischen den Zeiträumen dient**\
@@ -73,7 +73,7 @@ Eine Timeline mit einem Range Slider stellt das letzte Must-Have Feature dar. Da
 
 
 ## Optional Features
-Optionale Features in unserem Projekt  
+Ein Onboarding ist für unseren Projektkontext sinnvoll, jedoch optional. Das Onboarding könnte potenziell dabei helfen, ein
 
 ## Project Schedule
 _Make sure that you plan your work so that you can avoid a big_
@@ -109,3 +109,6 @@ _part of the structure to what extend._
 
 ---
 Umfang: ~3-4 pages of text, ~5-6 pages of sketches and images with explanation
+To-Dos: 
+- [ ] Bilder & Skizzen hinzufügen und erklären
+- [ ] Notion checken: was fehlt noch? 
