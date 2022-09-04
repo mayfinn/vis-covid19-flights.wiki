@@ -24,6 +24,8 @@ PROJECT URL
 
 ## Related Work (?)
 
+## First Approaches
+
 ## Project Objectives and Goals
 _Provide the primary questions you are trying to answer with your visualisation._
 _What would you like to learn and accomplish? List the benefits._
@@ -50,8 +52,7 @@ Trotz der Filterung einzelner Kalenderwochen, wird eine Summe von 30 Ländern in
 _From where and how are you collecting your data? If appropriate, provide a link_
 _to your data sources. _
 
-Die Daten wurden 
-
+Alle Quellen für die verwendeten Daten stammen aus dem Internet. Die Quellen wurden nach sorgfältiger Recherche mit möglichen Alternativdaten verglichen und für unseren Projektkontext abgewägt.
 - COVID-19 Data:
 - Flugverhalten (EU & EWR):
 
@@ -62,15 +63,17 @@ _derive from your data? How would data processing be implemented?_
 ## Visualisation Design
 
 ## Must-Have Features
-Das zentrale Feature in unserem Projekt war insbesondere die visuelle Darstellung des Flugverhaltens der EU- und EUW-Länder in Zusammenhang mit der COVID-19 Pandemie. Die visuelle Darstellung besteht aus drei separaten Bausteinen:  
-- Die Darstellung des Flugverhaltens während der COVID-19 Pandemie aller EU- und EUW-Länder
-- Die Darstellung der COVID-19 Fallzahlen in den jeweiligen Ländern
-- Eine Timeline die zur Navigation zwischen den Zeiträumen dient 
+Das zentrale Feature in unserem Projekt war insbesondere die visuelle Darstellung des Flugverhaltens der EU- und EUW-Länder in Zusammenhang mit der COVID-19 Pandemie. Die visuelle Darstellung besteht aus drei separaten Bausteinen Diese Bausteine werden jeweils als individuelle Features implementiert:  
+- **Die Darstellung des Flugverhaltens während der COVID-19 Pandemie aller EU- und EUW-Länder**\
+Das Flugverhalten der Länder soll durch ein Chord Diagramm visualisiert werden. Für eine erhöhte Übersichtlichkeit, sollte den einzelnen Ländern individuelle Farbtöne zugewiesen werden. Weitere Features wurde in [Tasks](https://github.com/finnge/vis-covid19-flights/wiki/Project-Plan-Documentation/_edit#tasks) erläutert.
+- **Die Darstellung der COVID-19 Fallzahlen in den jeweiligen Ländern**\
+Für die Darstellung der COVID-19 Fallzahlen sollen Balkendiagramme um das Chord Diagramm platziert werden. Ein Balken entspricht hierbei einem Land. Zudem sollen horizontale Gitternetzlinien zur besseren Orientierung implementiert werden.
+- **Eine Timeline, die zur Navigation zwischen den Zeiträumen dient**\
+Eine Timeline mit einem Range Slider stellt das letzte Must-Have Feature dar. Das Zeitintervall der Timeline spiegelt die Dauer der COVID-19 Pandemie wider und beinhaltet relevante Events während der Pandemie. Mit dem Slider sollen die Kalenderwochen interaktiv ausgewählt werden können, um so den das Chord-Diagramm des Flugverkehrs für einen bestimmten Zeitraum anzeigen lassen zu können.
 
 
 ## Optional Features
 Optionale Features in unserem Projekt  
-
 
 ## Project Schedule
 _Make sure that you plan your work so that you can avoid a big_
@@ -78,7 +81,11 @@ _rush right before the final project deadline, and delegate different_
 _modules and responsibilities among your team members. Write_
 _your schedule in terms of weekly deadlines._
 
-<img width="439" alt="timeline_vi_flugverkehr" src="https://user-images.githubusercontent.com/56262612/188312908-9cd80ade-0d7f-4257-a222-3949e1fa641b.png">
+
+![image](https://user-images.githubusercontent.com/56262612/188328061-083639c4-7db4-4fe9-91d8-4ab8db78180b.png)
+
+
+
 
 ## Implementation details // HELP ⚠️
 _List what tools/frameworks you used to implement your interactive_
