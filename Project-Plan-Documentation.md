@@ -36,7 +36,7 @@ Des Weiteren soll auch die Fähigkeit angeeignet werden, mehrere Daten und Visua
 ## Tasks
 _Describe in detail which data manipulations (sort, filter,..) and visual_
 _manipulations (zoom, selection,...) you would want to implement and how these_
-_support the goals. _
+support the goals. _
 
 In unserem Projekt sollen visuelle Manipulationen Datenmanipulationen implementiert werden, die die Darstellung der 3 Aspekte "COVID-19 Fallzahlen", "Flugverhalten" und "COVID-19 Events" in einem Chord Diagramm eindeutiger veranschaulichen soll.
 
@@ -47,17 +47,17 @@ Durch die allgemein hohe Informationsdichte unseres Projekts, wird eine hohe Üb
 Trotz der Filterung einzelner Kalenderwochen, wird eine Summe von 30 Ländern innerhalb des Chord Diagramms zugleich angezeigt. Interessieren sich Betrachter:innen nur für das Flugverhalten gewisser Länder, kann so das Auffassen der Daten durch die mangelnde Übersichtlichkeit erschwert werden. Mit der Implementierung vom Hovering, können bestimmte Länder ausgewählt werden, dessen Verbindungen durch das Verblassen anderer nodes hervorgehoben werden. 
 
 ## Data
-From where and how are you collecting your data? If appropriate, provide a link
-to your data sources. \
+_From where and how are you collecting your data? If appropriate, provide a link_
+_to your data sources. _
 
 Die Daten wurden 
 
 - COVID-19 Data:
 - Flugverhalten (EU & EWR):
 
-## Data Processing
-Do you expect to do substantial data cleanup? What quantities do you plan to
-derive from your data? How would data processing be implemented?
+## Data Processing // HELP ⚠️
+_Do you expect to do substantial data cleanup? What quantities do you plan to_
+_derive from your data? How would data processing be implemented?_
 
 ## Visualisation Design
 
@@ -73,21 +73,32 @@ Optionale Features in unserem Projekt
 
 
 ## Project Schedule
-Make sure that you plan your work so that you can avoid a big
-rush right before the final project deadline, and delegate different
-modules and responsibilities among your team members. Write
-your schedule in terms of weekly deadlines.
+_Make sure that you plan your work so that you can avoid a big_
+_rush right before the final project deadline, and delegate different_
+_modules and responsibilities among your team members. Write_
+_your schedule in terms of weekly deadlines._
 
 <img width="439" alt="timeline_vi_flugverkehr" src="https://user-images.githubusercontent.com/56262612/188312908-9cd80ade-0d7f-4257-a222-3949e1fa641b.png">
 
-## Implementation details
-List what tools/frameworks you used to implement your interactive
-visualisation. List the difficulties you encountered. List which of
-the desired features are implemented and which are missing.
+## Implementation details // HELP ⚠️
+_List what tools/frameworks you used to implement your interactive_
+_visualisation. List the difficulties you encountered. List which of_
+_the desired features are implemented and which are missing._
 
 ## Work Breakdown Structure
-(e.g. matrix) with a statement which project member did which
-part of the structure to what extend.
+_(e.g. matrix) with a statement which project member did which_
+_part of the structure to what extend._
+
+|   | Lining Bao | Finn Gedrath | Leonard Pelzer |
+| ------------- | ------------- |  ------------- |  ------------- |
+| Datenquellen suchen | Content Cell  |  Content Cell  |  Content Cell  |
+| Visualisierung skizzieren | Content Cell  |  Content Cell  |  Content Cell  |
+| Daten aggregieren | Content Cell  |  Content Cell  |  Content Cell  |
+| Definition der Farbgebung und Skalen | Content Cell  |  Content Cell  |  Content Cell  |
+| Implementation Chord Diagram  | Content Cell  |  Content Cell  |  Content Cell  |
+| Implementation Balkendiagramm | Content Cell  |  Content Cell  |  Content Cell  |
+| Implementation Timeline | Content Cell  |  Content Cell  |  Content Cell  |
+
 
 ---
 Umfang: ~3-4 pages of text, ~5-6 pages of sketches and images with explanation
