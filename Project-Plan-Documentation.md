@@ -29,16 +29,20 @@ Provide the primary questions you are trying to answer with your visualisation.
 What would you like to learn and accomplish? List the benefits.
 
 ## Tasks
+Describe in detail which data manipulations (sort, filter,..) and visual
+manipulations (zoom, selection,...) you would want to implement and how these
+support the goals. \
+
 **Data Manipulation**
 
 **Visual Manipulation**
-Describe in detail which data manipulations (sort, filter,..) and visual
-manipulations (zoom, selection,...) you would want to implement and how these
-support the goals.
+
 
 ## Data
 From where and how are you collecting your data? If appropriate, provide a link
 to your data sources. \
+
+Die Daten wurden 
 
 - COVID-19 Data:
 - Flugverhalten (EU & EWR):
