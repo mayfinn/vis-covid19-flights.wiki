@@ -57,6 +57,7 @@ _manipulations (zoom, selection,...) you would want to implement and how these_
 support the goals. _
 
 In unserem Projekt sollen visuelle Manipulationen Datenmanipulationen implementiert werden, die die Darstellung der 3 Aspekte "COVID-19 Fallzahlen", "Flugverhalten" und "COVID-19 Events" in einem Chord Diagramm eindeutiger veranschaulichen soll. `Hatten wir Chord Diagramm Inspirationen?`
+- Problem: allgemein geringe Übersichtlichkeit
 
 **Data Manipulation**
 Durch die allgemein hohe Informationsdichte unseres Projekts, wird eine hohe Übersichtlichkeit im Chord Diagramm behindert. Wir verwenden eine Timeline zum Filtern der Daten, um abhängig vom ausgewählten Zeitpunkt gesonderte Nodes und dessen Arcs darzustellen. So soll nur das Flugverhalten der Länder zu einem bestimmten Zeitpunkt bzw. Kalenderwoche angezeigt werden, das durch den Regulator einer Timeline bestimmt wird.
@@ -84,6 +85,8 @@ _Do you expect to do substantial data cleanup? What quantities do you plan to_
 _derive from your data? How would data processing be implemented?_
 
 ## Visualisation Design
+- Wie wurde die Farbauswahl getroffen?
+
 
 ## Must-Have Features
 Das zentrale Feature in unserem Projekt war insbesondere die visuelle Darstellung des Flugverhaltens der EU- und EUW-Länder in Zusammenhang mit der COVID-19 Pandemie. Die visuelle Darstellung besteht aus drei separaten Bausteinen Diese Bausteine werden jeweils als individuelle Features implementiert:  
