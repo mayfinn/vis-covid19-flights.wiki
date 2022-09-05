@@ -33,6 +33,7 @@ zu  Flugverkehrsdaten ausgewählt. Durch den starken Einfluss der COVID-19 Pande
 
 - warum nur europa?
 - warum flüge?
+- warum chord diagramm?
 
 ![image](https://user-images.githubusercontent.com/56262612/188515235-4150f985-dc5d-438b-a247-c2b0f144f55e.png)
 
