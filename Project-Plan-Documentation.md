@@ -25,7 +25,8 @@ Während der Corona-Pandemie mussten einige Branchen starke Einbußen hinnehmen.
 Ziel dieses Projektes ist die Darstellung der Flüge innerhalb Europas in Kombination mit den jeweiligen Infektionszahlen der einzelnen Länder.
 
 ## First Approaches
-Für unsere ersten Projektideen haben wir zu Beginn die Methode des Brainstormings verwendet, um innerhalb der Gruppe möglichst viele potenzielle Ideen zu generieren. Die COVID-19 Pandemie stellte sich dabei als wiederkehrender Bestandteil dieses Prozesses heraus und stellte folglich den Fokuspunkt unseres Projekts dar. Um mehrere Datenquellen zu kombinieren entschieden wir uns zusätzlich für Pendlerdaten zwischen den einzelnen Bundesländern in Deutschland. Ein erster skizzenhafter Entwurf sah wie folgt aus:\
+Für unsere ersten Projektideen haben wir zu Beginn die Methode des Brainstormings verwendet, um innerhalb der Gruppe möglichst viele potenzielle Ideen zu generieren. Die COVID-19 Pandemie stellte sich dabei als wiederkehrender Bestandteil dieses Prozesses heraus und stellte folglich den Fokuspunkt unseres Projekts dar. Um mehrere Datenquellen zu kombinieren entschieden wir uns zusätzlich für Pendlerdaten zwischen den einzelnen Bundesländern in Deutschland. Ein erster skizzenhafter Entwurf sah wie folgt aus:
+- Gütekriterien zu Beginn: Interaktivität, verlauf über eine Zeit, Daten Mapping\
 ![image](https://user-images.githubusercontent.com/56262612/188333597-e4d6e933-0e2e-4ac8-a243-3ce7c2a9dab9.png)
 
 
