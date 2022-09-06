@@ -3,7 +3,7 @@ Für unsere ersten Projektideen haben wir zu Beginn die Methode des Brainstormin
 
 ![image](https://user-images.githubusercontent.com/56262612/188333597-e4d6e933-0e2e-4ac8-a243-3ce7c2a9dab9.png)
 
-Aufgrund von unzureichenden Daten mussten wir uns jedoch von dieser Projektidee entfernen. Mit dem Ziel, eine Quelle zu finden, die übereinstimmend mit den COVID-19 Datensatz über Daten in kurzen Zeitintervallen verfügt, entschieden wir uns letztendlich für Flugverkehrsdaten. 
+Aufgrund von unzureichenden Daten mussten wir uns jedoch von dieser Projektidee entfernen. Mit dem Ziel, eine Quelle zu finden, die übereinstimmend mit den COVID-19 Datensatz über Daten in kurzen Zeitintervallen verfügt, entschieden wir uns letztendlich für Flugverkehrsdaten innerhalb der EU/EUW. 
 
 
 ## Visualisation Design
@@ -15,9 +15,6 @@ Quelle: openflights.org
 Hier stellte sich jedoch die Darstellung in Kombination mit den Inzidenzwerten über einen längeren Zeitraum als Hindernis dar. Über eine Karte war es schwierig, sowohl den Verlauf der COVID-19 Pandemie zu zeigen, als auch Cluttering zu vermeiden. Auch eine hohe Data Density und Data Ink Ratio war durch die Größe der Karte problematisch umzusetzen. \
 Mit weiterer Recherche erschien das Implementieren eines Chord Diagramms sinnvoll, welches häufig verwendet wird, um Ströme zwischen zwei Entitäten zu visualisieren. 
 
-
-- warum nur europa?
-- warum flüge?
 - warum chord diagramm?
 
 ![image](https://user-images.githubusercontent.com/56262612/188515235-4150f985-dc5d-438b-a247-c2b0f144f55e.png)
