@@ -19,8 +19,6 @@ Flugverhalten während der Corona Pandemie
 ---
 
 ## Work Breakdown Structure
-_(e.g. matrix) with a statement which project member did which_
-_part of the structure to what extend._
 
 |   | Lining Bao | Finn Gedrath | Leonard Pelzer |
 | ------------- | ------------- |  ------------- |  ------------- |
