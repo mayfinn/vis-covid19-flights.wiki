@@ -14,6 +14,10 @@ Chartjunk
 - durchgehende horizontale linien nötig, um trotz winkel orientierung zu behalten
 - evtl gestrichelte linie bei der timeline nicht nötig. punkt als indikator genügt
 
+Data Ink ratio geht einher mit chartjunk
+- "erase non-data-ink" -> farbe der balkendiagramm an sich keine aussagekraft & lenkt ab aber keine alternative darstellungsmöglichkeit?
+
+
 Data Density
 - sehr hoch: Fallzahlen, Ländernamen, Überblick Flugverkehr,Flugverkehr für eine KW, Timeline, (Events), KW, Jahr und das alles über eine Zeitperiode
 
