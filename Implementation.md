@@ -21,3 +21,9 @@ Auch ist es sinnvoll, ein Land oder eine Flugverbindung über eine bestimmte Zei
 _List what tools/frameworks you used to implement your interactive_
 _visualisation. List the difficulties you encountered. List which of_
 _the desired features are implemented and which are missing._
+
+- 3 D3 Grafiken/Charts: Timeline, Chord, Balken
+- chord diagramm komplexe darstellungen
+- effiziente aktualisierung des chord/balkendiagramms
+- timeline wird neu geladen wenn die bildschimrgröße sich ändert -> responsiveness
+- vanilla js / css sonst keine präprozessoren
