@@ -14,7 +14,7 @@ Ein Onboarding ist für unseren Projektkontext sinnvoll aber optional. Das Onboa
 
 ![image](https://user-images.githubusercontent.com/56262612/188514233-da02e1e6-935f-4862-a92b-910d8b0ba9fd.png)
 
-Ein weiteres optionales Feature ist die Anzeige eines Tooltips, wenn ein User über ein Land hovert. Im Tooltip kann beispielsweise sowohl das Land, als auch die Infektionszahlen für den Zeitraum ausgeschrieben werden.
+Ein weiteres optionales Feature ist die Anzeige eines Tooltips, wenn ein User über ein Land oder einen Balken hovert. Im Tooltip kann beispielsweise sowohl das Land, als auch die Infektionszahlen für den Zeitraum ausgeschrieben werden.
 Auch ist es sinnvoll, ein Land oder eine Flugverbindung über eine bestimmte Zeitperiode ausgewählt zu lassen. Damit gäbe es die Möglichkeit, sich die Fallzahlen für das ausgewählte Land über mehrere Wochen anzeigen zu lassen. In Anbetracht der begrenzten Zeit ist sollte der Scope des Projekts festgelegt werden und leider von komplexen Vorgängen abgesehen werden. 
 
 ## Implementation details 
