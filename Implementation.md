@@ -18,12 +18,6 @@ Ein weiteres optionales Feature ist die Anzeige eines Tooltips, wenn ein User ü
 Auch ist es sinnvoll, ein Land oder eine Flugverbindung über eine bestimmte Zeitperiode ausgewählt zu lassen. Damit gäbe es die Möglichkeit, sich die Fallzahlen für das ausgewählte Land über mehrere Wochen anzeigen zu lassen. In Anbetracht der begrenzten Zeit ist sollte der Scope des Projekts festgelegt werden und leider von komplexen Vorgängen abgesehen werden. 
 
 ## Implementation details // HELP ⚠️
-_List what tools/frameworks you used to implement your interactive_
-_visualisation. List the difficulties you encountered. List which of_
-_the desired features are implemented and which are missing._
+Unsere Visualisierung besteht aus insgesamt 3 D3 Grafiken: der Timeline, einem Chord Diagramm und einem Balkendiagramm. Für die Implementierung haben wir abgesehen vom D3-Framework vanilla Javascript und CSS verwendet. \
+Probleme in der Entwicklung hatten wir insbesondere mit D3 und der Implementierung eines komplexen Chord Diagramms. Zudem stellte die effiziente Aktualisierung der gesamten Grafik ein Hindernis dar, da bei jeder neuen Datumsauswahl die gesamte Grafik neu geladen werden muss. Ändert sich die Bildschirmgröße, wird auch die Timeline neu geladen, was ein Problem mit der Responsiveness darstellt.
 
-- 3 D3 Grafiken/Charts: Timeline, Chord, Balken
-- chord diagramm komplexe darstellungen
-- effiziente aktualisierung des chord/balkendiagramms
-- timeline wird neu geladen wenn die bildschimrgröße sich ändert -> responsiveness
-- vanilla js / css sonst keine präprozessoren
