@@ -1,13 +1,15 @@
 ## First Approach
 Für unsere ersten Projektideen haben wir zu Beginn die Methode des Brainstormings verwendet, um innerhalb der Gruppe möglichst viele potenzielle Ideen zu generieren. Die COVID-19 Pandemie stellte sich dabei als wiederkehrender Bestandteil dieses Prozesses heraus und bildete folglich den Fokuspunkt unseres Projekts. Um mehrere Datenquellen zu kombinieren entschieden wir uns zunächst für Pendlerdaten zwischen den einzelnen Bundesländern in Deutschland. Ein erster skizzenhafter Entwurf sah wie folgt aus:
 
-![image](https://user-images.githubusercontent.com/56262612/188678758-3a0733de-f80b-4180-88c5-b1524312a5a4.png)\
+![image](https://user-images.githubusercontent.com/56262612/188678758-3a0733de-f80b-4180-88c5-b1524312a5a4.png)
+
 Aufgrund von unzureichenden Daten mussten wir uns jedoch von dieser Projektidee entfernen. Mit dem Ziel, eine Quelle zu finden, die übereinstimmend mit den COVID-19 Datensatz über Daten in kurzen Zeitintervallen verfügt, entschieden wir uns letztendlich für Flugverkehrsdaten innerhalb der EU/EUW. 
 
 
 ## Visualisation Design
 
-Die Herausforderung unseres Designs war es vor allem, den Verlauf der Fallzahlen während der COVID-19 Pandemie in Zusammenhang mit den Flugverkehrsdaten vieler Länder darzustellen. Unsere Initial Design-Ideen orientierten sich aufgrund der simplen Abbildung von Flugverkehrsdaten stark an die Kartendarstellung. Eine mögliche Visualisierung war demnach die Abbildung des Flugverkehrs über die Landkarte des europäischen Raumes:\
+Die Herausforderung unseres Designs war es vor allem, den Verlauf der Fallzahlen während der COVID-19 Pandemie in Zusammenhang mit den Flugverkehrsdaten vieler Länder darzustellen. Unsere Initial Design-Ideen orientierten sich aufgrund der simplen Abbildung von Flugverkehrsdaten stark an die Kartendarstellung. Eine mögliche Visualisierung war demnach die Abbildung des Flugverkehrs über die Landkarte des europäischen Raumes:
+
 ![image](https://user-images.githubusercontent.com/56262612/188678669-f5f1c0ac-4a9e-4c9e-a8f8-d38861552b9a.png)_Quelle: openflights.org_
 
 Hier stellte sich jedoch die Darstellung in Kombination mit den Inzidenzwerten über einen längeren Zeitraum als Hindernis dar. Über eine Karte war es schwierig, sowohl den Verlauf der COVID-19 Pandemie zu zeigen, als auch Cluttering zu vermeiden. Auch eine hohe Data Density und Data Ink Ratio war durch die Größe der Karte problematisch umzusetzen.\
