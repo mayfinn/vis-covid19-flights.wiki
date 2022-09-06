@@ -26,7 +26,7 @@ Visuelle Variablen:
 - position: timeline, überblick v. flugverkehr
 - Length: verwendet für Balkendiagramm - welcher Balken ist größer = höhere Fallzahl? nicht optimal, da bars nicht aligned sind
 - shape: unterschiedliche entitäten sind unterschiedlich geformt -> abgrenzung
-- colors: qualitative colors für qualitative data verwendet. problem: hohe anzahl der farbtöne erweckt assoziationen & grouping
+- colors: qualitative colors für nominale, qualitative data verwendet. problem: hohe anzahl der farbtöne erweckt assoziationen & grouping
 - texture: nope
 - orientation: nope
 - value: nope
