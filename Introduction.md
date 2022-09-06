@@ -20,18 +20,4 @@ Eine Anwendung an die wir uns orientiert haben ist die App "Flightradar24". Mit 
 
 ![image](https://user-images.githubusercontent.com/56262612/188677996-e5968ad2-d818-4e7e-8d13-559f8d7f65ec.png)
 
-## Work Breakdown Structure
-_(e.g. matrix) with a statement which project member did which_
-_part of the structure to what extend._
-
-|   | Lining Bao | Finn Gedrath | Leonard Pelzer |
-| ------------- | ------------- |  ------------- |  ------------- |
-| Datenquellen suchen | Content Cell  |  Content Cell  |  Content Cell  |
-| Visualisierung skizzieren | Content Cell  |  Content Cell  |  Content Cell  |
-| Daten aggregieren | Content Cell  |  Content Cell  |  Content Cell  |
-| Definition der Farbgebung und Skalen | Content Cell  |  Content Cell  |  Content Cell  |
-| Implementation Chord Diagram  | Content Cell  |  Content Cell  |  Content Cell  |
-| Implementation Balkendiagramm | Content Cell  |  Content Cell  |  Content Cell  |
-| Implementation Timeline | Content Cell  |  Content Cell  |  Content Cell  |
-
 
