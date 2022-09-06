@@ -10,20 +10,10 @@ Seit Beginn der Coronavirus-Pandemie hat das Epidemie-Informations-Team des ECDC
 Die Daten in diesem Datensatz wurden aus dem vollständigen OpenSky-Datensatz abgeleitet und bereinigt, um die Entwicklung des Luftverkehrs während der COVID-19-Pandemie zu veranschaulichen. Sie umfassen alle Flüge, die von den mehr als 2500 Mitgliedern des Netzwerks seit dem 1. Januar 2019 beobachtet wurden.
 
 
+## Data Processing 
 
+Die Größe des Flugverhaltens-Datensatzes umfasste zu Beginn insgesamt 18GB, da er alle Flüge weltweit beinhaltete. Dieser Datensatz musste für die Implementierung auf wenige KB komprimiert, aggregiert und zusammengepackt in Javascript werden. Des Weiteren konnten die 18GB durch die enorme Größe nicht im Arbeitsspeicher verarbeitet werden, wodurch die Prozedur über Streams verlief und dadurch viel Zeit in Anspruch genommen hat. Die Corona Datensätze waren im Gegenzug deutlich kleiner, da teilweise Fälle über mehrere Tage nicht gemeldet werden.
 
-## Data Processing // HELP ⚠️
-_Do you expect to do substantial data cleanup? What quantities do you plan to_
-_derive from your data? How would data processing be implemented?_
+Auch die Anzahl der Länder mussten aufgrund von zu großer Daten und Visualisierungsschwierigkeiten gekürzt werden. So haben wir uns von der anfänglichen  Integration aller Länder weltweit, zur Zusammenfassung mehrere Kontinente und Begrenzung auf den Kontinent Europa, bis schließlich zum Einbeziehen der EU und EUW Länder bewegt.
 
-- 18gb -> wenige kb
-- datenquelle hatte jeden flug weltweit -> musste gekürzt werden, aggregiert, zusammengepackt -> js komprimiert
-- 18gb konnten nicht in arbeitsspeicher, sondern über streams gemacht werden
-- halbe stunde mind.
-
-- corona daten kleiner 
-- problem: zu wenige daten/gemeldete fälle. über mehrere tage keine, die dann anchgeholt wurden
-
-- kürzung der länder 
-- weltweit -> zusammenfassung von kontinenten -> eruopa -> eu + co
 
