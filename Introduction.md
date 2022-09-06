@@ -15,9 +15,6 @@ Mit dem Projekt möchten wir die Learnings aus dem Modul **Visualisation** verti
 
 ## Project Schedule
 
-![image](https://user-images.githubusercontent.com/56262612/188328061-083639c4-7db4-4fe9-91d8-4ab8db78180b.png)
-
-
 ## Work Breakdown Structure
 _(e.g. matrix) with a statement which project member did which_
 _part of the structure to what extend._
