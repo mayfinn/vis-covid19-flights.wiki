@@ -8,7 +8,7 @@ Die **Data Density** ist der Anteil an der Gesamtgröße des Diagramms, der für
 
 Tufte bevorzugt das Maximieren des **Data-Ink Ratios** und Entfernen von überflüssigem Data-Ink ohne Datenverluste. In unserem Fall hat die Farbe des Balkendiagramms keine Aussagekraft und birgt das Risiko, Betrachter:innen abzulenken. Hier stellt sich die Frage nach einer alternativen Darstellungsmöglichkeit, die die Sichtbarkeit Balkendiagramm vermindert. 
 
-**Chartjunk **bezeichnet eine übermäßige und unnötige Verwendung von grafischen Elementen und Diagrammen. Der Hintergrund der Timeline stellt ein solches Element ohne Mehrwert dar, da die Timeline auch ohne den Hintergrund gut sichtbar ist.
+**Chartjunk** bezeichnet eine übermäßige und unnötige Verwendung von grafischen Elementen und Diagrammen. Der Hintergrund der Timeline stellt ein solches Element ohne Mehrwert dar, da die Timeline auch ohne den Hintergrund gut sichtbar ist.
 
 Entsprechend des letzten Prinzips, **Layering und Separation**, werden die Daten der Fallzahlen und die Flugdaten durch die Auswahl unterschiedlicher qualitativer Farben und Formen dargestellt. Durch die hohe Anzahl der verwendeten Farben, besteht jedoch das Risiko, dass ähnliche Farbtöne Assoziationen und Grouping erwecken.
 
