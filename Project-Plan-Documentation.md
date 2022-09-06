@@ -24,26 +24,9 @@ PROJECT URL
 Während der Corona-Pandemie mussten einige Branchen starke Einbußen hinnehmen. Eine hiervon betroffene Branche ist die Luftfahrtindustrie. Insbesondere Passagierflüge konnten aufgrund der schnellen Verbreitung des Virus nicht durchgeführt werden. Die Verbreitung des Virus über Ländergrenzen hinweg sollte verhindert werden. Zusätzlich ist die Ansteckungsgefahr innerhalb eines Flugzeuges sehr hoch.
 Ziel dieses Projektes ist die Darstellung der Flüge innerhalb Europas in Kombination mit den jeweiligen Infektionszahlen der einzelnen Länder.
 
-## First Approaches
-Für unsere ersten Projektideen haben wir zu Beginn die Methode des Brainstormings verwendet, um innerhalb der Gruppe möglichst viele potenzielle Ideen zu generieren. Die COVID-19 Pandemie stellte sich dabei als wiederkehrender Bestandteil dieses Prozesses heraus und stellte folglich den Fokuspunkt unseres Projekts dar. Um mehrere Datenquellen zu kombinieren entschieden wir uns zusätzlich für Pendlerdaten zwischen den einzelnen Bundesländern in Deutschland. Ein erster skizzenhafter Entwurf sah wie folgt aus:
-- Gütekriterien zu Beginn: Interaktivität, verlauf über eine Zeit, Daten Mapping\
-![image](https://user-images.githubusercontent.com/56262612/188333597-e4d6e933-0e2e-4ac8-a243-3ce7c2a9dab9.png)
 
-
-zu  Flugverkehrsdaten ausgewählt. Durch den starken Einfluss der COVID-19 Pandemie auf den internationalen Flugverkehr 
-
-- warum nur europa?
-- warum flüge?
-- warum chord diagramm?
-
-![image](https://user-images.githubusercontent.com/56262612/188515235-4150f985-dc5d-438b-a247-c2b0f144f55e.png)
-
-Erste Skizze zur Visualisierung
 
 ## Project Objectives and Goals
-_Provide the primary questions you are trying to answer with your visualisation._
-_What would you like to learn and accomplish? List the benefits._
-
 
 Wie hat die COVID-19 Pandemie das europäische Flugverhalten beeinflusst? Das Ziel unseres Projektes ist es, den Zusammenhang zwischen der Höhe der COVID-19 Fallzahlen, einflussreichen COVID-19 Events und der Flugzahlen durch unsere Visualisierung dazustellen. Für die Umsetzung dieses Projektes werden zwei elementare Datenquellen benötigt. Dies sind zum Einen die Flugdaten der einzelnen Fluggesellschaften. Welche Flüge sind zu welcher Zeit von welchem Flughafen gestartet? Wo sind diese Flüge gelandet?
 Je mehr Flugdaten vorhanden sind, desto genauer und aussagekräftiger ist die letztendliche Visualiserung.
@@ -52,23 +35,27 @@ Zum Anderen müssen die Corona-Inzidenzen der einzelnen EU-Länder vorhanden sei
 Mit dem Projekt möchten wir die Learnings aus dem Modul **Visualisation** vertiefen und erweitern. Erlernte Design Prinzipien und Kriterien sollen in einem selbstständigen Projekt angewandt werden und..
 Des Weiteren soll auch die Fähigkeit angeeignet werden, mehrere Daten und Visualisierungen in einer Darstellung miteinander zu vereinen.
 
+## Related Work 
+
+## First Approach
+Für unsere ersten Projektideen haben wir zu Beginn die Methode des Brainstormings verwendet, um innerhalb der Gruppe möglichst viele potenzielle Ideen zu generieren. Die COVID-19 Pandemie stellte sich dabei als wiederkehrender Bestandteil dieses Prozesses heraus und bildete folglich den Fokuspunkt unseres Projekts. Um mehrere Datenquellen zu kombinieren entschieden wir uns zunächst für Pendlerdaten zwischen den einzelnen Bundesländern in Deutschland. Ein erster skizzenhafter Entwurf sah wie folgt aus:\
+
+![image](https://user-images.githubusercontent.com/56262612/188333597-e4d6e933-0e2e-4ac8-a243-3ce7c2a9dab9.png)
+
+Aufgrund von unzureichenden Daten mussten wir uns jedoch von dieser Projektidee entfernen. Mit dem Ziel, eine Quelle zu finden, die übereinstimmend mit den COVID-19 Datensatz über Daten in kurzen Zeitintervallen verfügt, entschieden wir uns letztendlich für Flugverkehrsdaten. 
+
+
 ## Tasks
-_Describe in detail which data manipulations (sort, filter,..) and visual_
-_manipulations (zoom, selection,...) you would want to implement and how these_
-support the goals. _
 
-In unserem Projekt sollen visuelle Manipulationen Datenmanipulationen implementiert werden, die die Darstellung der 3 Aspekte "COVID-19 Fallzahlen", "Flugverhalten" und "COVID-19 Events" in einem Chord Diagramm eindeutiger veranschaulichen soll. `Hatten wir Chord Diagramm Inspirationen?`
-- Problem: allgemein geringe Übersichtlichkeit
+In unserem Projekt sollen visuelle Manipulationen Datenmanipulationen implementiert werden, die die Darstellung der 3 Aspekte "COVID-19 Fallzahlen", "Flugverhalten" und "COVID-19 Events" in einem Chord Diagramm eindeutiger veranschaulichen soll. Da die Übersichtlichkeit und das Cluttering unseres Diagramms ein schwerwiegendes Problem darstellt, werden Data und Visual Manipulations implementiert.
 
-**Data Manipulation**
+**Data Manipulation**\
 Durch die allgemein hohe Informationsdichte unseres Projekts, wird eine hohe Übersichtlichkeit im Chord Diagramm behindert. Wir verwenden eine Timeline zum Filtern der Daten, um abhängig vom ausgewählten Zeitpunkt gesonderte Nodes und dessen Arcs darzustellen. So soll nur das Flugverhalten der Länder zu einem bestimmten Zeitpunkt bzw. Kalenderwoche angezeigt werden, das durch den Regulator einer Timeline bestimmt wird.
 
-**Visual Manipulation**
+**Visual Manipulation**\
 Trotz der Filterung einzelner Kalenderwochen, wird eine Summe von 30 Ländern innerhalb des Chord Diagramms zugleich angezeigt. Interessieren sich Betrachter:innen nur für das Flugverhalten gewisser Länder, kann so das Auffassen der Daten durch die mangelnde Übersichtlichkeit erschwert werden. Mit der Implementierung vom Hovering, können bestimmte Länder ausgewählt werden, dessen Verbindungen durch das Verblassen anderer nodes hervorgehoben werden. 
 
 ## Data
-_From where and how are you collecting your data? If appropriate, provide a link_
-_to your data sources. _
 
 Alle Quellen für die verwendeten Daten stammen aus dem Internet. Die Quellen wurden nach sorgfältiger Recherche mit möglichen Alternativdaten verglichen und für unseren Projektkontext abgewägt.
 - Wieso haben wir uns für wöchentliche Daten entschieden? Wieso nur für Europa? Flug & COVID mussten passen
@@ -86,6 +73,17 @@ _Do you expect to do substantial data cleanup? What quantities do you plan to_
 _derive from your data? How would data processing be implemented?_
 
 ## Visualisation Design
+
+
+
+- warum nur europa?
+- warum flüge?
+- warum chord diagramm?
+
+![image](https://user-images.githubusercontent.com/56262612/188515235-4150f985-dc5d-438b-a247-c2b0f144f55e.png)
+
+Erste Skizze zur Visualisierung
+
 - Wie wurde die Farbauswahl getroffen?
 
 
