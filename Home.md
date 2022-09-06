@@ -15,4 +15,3 @@ Germany
 
 **Project Title** \
 Flugverhalten während der Corona Pandemie
-PROJECT URL
