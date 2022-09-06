@@ -9,9 +9,9 @@ Campus Gummersbach \
 Germany
 
 **Team**
-- [Lining Bao](https://github.com/Libao1): lining.bao@smail.th-koeln.de // MATRKLNR
-- [Finn Nils Gedrath](https://github.com/finnge): MATRKLNR
-- [Leonard Pelzer](https://github.com/leo-3108): MATRKLNR
+- [Lining Bao](https://github.com/Libao1): lining.bao@smail.th-koeln.de
+- [Finn Nils Gedrath](https://github.com/finnge): finn_nils.gedrath@smail.th-koeln.de
+- [Leonard Pelzer](https://github.com/leo-3108): leonard.pelzer@smail.th-koeln.de
 
 **Project Title** \
 Flugverhalten während der Corona Pandemie
