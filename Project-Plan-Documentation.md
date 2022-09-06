@@ -105,9 +105,8 @@ Ein Onboarding ist für unseren Projektkontext sinnvoll aber optional. Das Onboa
 
 (+ Tooltip beim Hovern)
 In Anbetracht der begrenzten Zeit ist sollte der Scope des Projekts festgelegt werden. 
-.
-.
-.
+(+ Ein Land ausgewählt lassen über die Zeit -> geht nicht weil Chord Diar´granmm immer neu generiert wird)
+(+ Flugverbindung hervorheben lassen -> komplex)
 
 ## Project Schedule
 _Make sure that you plan your work so that you can avoid a big_
