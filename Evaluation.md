@@ -4,7 +4,7 @@ Die Evaluation soll eine retrospektive kritische Beurteilung unseres Projekterge
 
 Das erste Prinzip der Graphical Integrity befasst sich damit, das visuelle Darstellung die Wahrheit repräsentieren müssen. Dieses Ziel verfolgen wir, indem die Skalen bei 0 beginnen und alle Graphen und Diagramme unserer Visualisierung beschriften. Jedoch sind die Abstände zwischen den Skalen des Balkendiagramms nicht kontinuierlich physisch proportional zu den veranschaulichten Daten. Durch diese Verzerrung besteht das Risiko, das Diagramm zu misinterpretieren. Von Betrachter:innen wird demnach gefordert, die Labels der horizontalen Gitterlinien durchgehend zu beachten, was eine niedrige Graphical Integrity bedeutet.
 
-
+![image](https://user-images.githubusercontent.com/56262612/188685373-98a15741-4c78-41b7-9e14-749d660d9953.png)
 
 
 
