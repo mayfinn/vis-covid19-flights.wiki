@@ -16,4 +16,14 @@ Die Daten in diesem Datensatz wurden aus dem vollständigen OpenSky-Datensatz ab
 _Do you expect to do substantial data cleanup? What quantities do you plan to_
 _derive from your data? How would data processing be implemented?_
 
+- 18gb -> wenige kb
+- datenquelle hatte jeden flug weltweit -> musste gekürzt werden, aggregiert, zusammengepackt -> js komprimiert
+- 18gb konnten nicht in arbeitsspeicher, sondern über streams gemacht werden
+- halbe stunde mind.
+
+- corona daten kleiner 
+- problem: zu wenige daten/gemeldete fälle. über mehrere tage keine, die dann anchgeholt wurden
+
+- kürzung der länder 
+- weltweit -> zusammenfassung von kontinenten -> eruopa -> eu + co
 
