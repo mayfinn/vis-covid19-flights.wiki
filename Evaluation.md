@@ -1,27 +1,26 @@
-1. Grapical Integrity
-- klares Labeling der nodes / balken durch länder
-- klares Labeling der Skalen
-- alle daten werden angezeigt
-- Bar chart beginnt bei 0
-- zunehmende Breite der Balken -> verwirrend, misinterpretation durch verzerrung und verformung möglich?
-- design variiert (s. skalen) -> betrachter muss durchgehend auf skalen achten, da sonst misinterpretation
-- abstände zwischen skalen stimmen nicht mehr überein
--> Avoidance of confounding design variation with data variation . In other words, the scale of the graphic should always correspond to changes in the data being represented [Friendly, 2005]. = Lie Factor -> Balken müssten eig noch mehr in die Höhe schießen, so sieht es beim durchswipen jedoch so aus, als würden die inzidenzen nicht deutlich steigen und immer an einem ähnlichen punkt sein
-- Graphen sind nciht durchgehend physisch proportional zu den Nummern/Daten sind
+## Evaluation
 
-Chartjunk
+Die Evaluation soll eine retrospektive kritische Beurteilung unseres Projektergebnisses sein. Dabei orientieren wir uns an Edward Tuftes Design Prinzipien.
+
+Das erste Prinzip der Graphical Integrity befasst sich damit, das visuelle Darstellung die Wahrheit repräsentieren müssen. Dieses Ziel verfolgen wir, indem die Skalen bei 0 beginnen und alle Graphen und Diagramme unserer Visualisierung beschriften. Jedoch sind die Abstände zwischen den Skalen des Balkendiagramms nicht kontinuierlich physisch proportional zu den veranschaulichten Daten. Durch diese Verzerrung besteht das Risiko, das Diagramm zu misinterpretieren. Von Betrachter:innen wird demnach gefordert, die Labels der horizontalen Gitterlinien durchgehend zu beachten, was eine niedrige Graphical Integrity bedeutet.
+
+
+
+
+
+2. Chartjunk
 - gut gelöst durch möglichkeit des hoverns
 - durchgehende horizontale linien nötig, um trotz winkel orientierung zu behalten
 - evtl gestrichelte linie bei der timeline nicht nötig. punkt als indikator genügt
 
-Data Ink ratio geht einher mit chartjunk
+3. Data Ink ratio geht einher mit chartjunk
 - "erase non-data-ink" -> farbe der balkendiagramm an sich keine aussagekraft & lenkt ab aber keine alternative darstellungsmöglichkeit?
 
 
-Data Density
+4. Data Density
 - sehr hoch: Fallzahlen, Ländernamen, Überblick Flugverkehr,Flugverkehr für eine KW, Timeline, (Events), KW, Jahr und das alles über eine Zeitperiode
 
-Layering & Separation:
+5. Layering & Separation:
 - layering & serparation durch farben & Formen
 - Daten der Fallzahlen werden separat ddargestellt als Flugverkehr
 - serparation einzelner länder durch quantitative farbauswahl
