@@ -12,7 +12,7 @@ Die Daten in diesem Datensatz wurden aus dem vollständigen OpenSky-Datensatz ab
 
 ## Data Processing 
 
-Die Größe des Flugverhaltens-Datensatzes umfasste zu Beginn insgesamt 18GB, da er alle Flüge weltweit beinhaltete. Dieser Datensatz musste für die Implementierung auf wenige KB komprimiert, aggregiert und zusammengepackt in Javascript werden. Des Weiteren konnten die 18GB durch die enorme Größe nicht im Arbeitsspeicher verarbeitet werden, wodurch die Prozedur über Streams verlief und dadurch viel Zeit in Anspruch genommen hat. Die Corona Datensätze waren im Gegenzug deutlich kleiner, da teilweise Fälle über mehrere Tage nicht gemeldet werden.
+Die Größe des Flugverhaltens-Datensatzes umfasste zu Beginn insgesamt 18GB, da er alle Flüge weltweit beinhaltete. Dieser Datensatz musste für die Implementierung auf wenige KB komprimiert, aggregiert und zusammengepackt in Javascript werden. Des Weiteren konnten die 18GB durch die enorme Größe nicht im Arbeitsspeicher verarbeitet werden, wodurch die Prozedur über Streams verlief und dadurch viel Zeit in Anspruch genommen hat. Die Corona Datensätze waren im Gegenzug deutlich kleiner, da teilweise Fälle über mehrere Tage nicht gemeldet werden. Zudem waren in der CSV der EU für einige Tage negative Werte vorhanden. Da wir davon ausgehen, dass es zurückgezogene Werte sind, haben wir die negativen Werte bei null abgeschnitten.
 
 Auch die Anzahl der Länder mussten aufgrund von zu großer Daten und Visualisierungsschwierigkeiten gekürzt werden. So haben wir uns von der anfänglichen  Integration aller Länder weltweit, zur Zusammenfassung mehrere Kontinente und Begrenzung auf den Kontinent Europa, bis schließlich zum Einbeziehen der EU und EUW Länder bewegt.
 
