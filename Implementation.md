@@ -10,7 +10,8 @@ Eine Timeline mit einem Range Slider stellt das letzte Must-Have Feature dar. Da
 
 
 ## Optional Features
-Ein Onboarding ist für unseren Projektkontext sinnvoll aber optional. Das Onboarding kann potenziell dabei helfen, ein komplexes Chord Diagramm mit mehreren Elementen schneller und besser zu verstehen. Dies würde durch eine interaktive Anleitung, die den Betrachter:innen Schritt für Schritt durch alle implementierten Elemente leitet und erklärt, realisiert werden.\
+Ein Onboarding ist für unseren Projektkontext sinnvoll aber optional. Das Onboarding kann potenziell dabei helfen, ein komplexes Chord Diagramm mit mehreren Elementen schneller und besser zu verstehen. Dies würde durch eine interaktive Anleitung, die den Betrachter:innen Schritt für Schritt durch alle implementierten Elemente leitet und erklärt, realisiert werden.
+
 ![image](https://user-images.githubusercontent.com/56262612/188514233-da02e1e6-935f-4862-a92b-910d8b0ba9fd.png)
 
 Ein weiteres optionales Feature ist die Anzeige eines Tooltips, wenn ein User über ein Land hovert. Im Tooltip kann beispielsweise sowohl das Land, als auch die Infektionszahlen für den Zeitraum ausgeschrieben werden.
