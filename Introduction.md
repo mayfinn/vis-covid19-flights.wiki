@@ -18,7 +18,23 @@ Eine Anwendung an die wir uns orientiert haben ist die App "Flightradar24". Mit 
 
 
 ## Project Schedule
+```mermaid 
+graph TB;
+	FA("Erste Projektidee entwickeln - 17.05 ")
+	--> EB("Datenquellen finden - 31.05")
+	--> VIS("Visualisierung skizzieren - 21.06")
+	--> MA("Daten aggregieren - 05.07")
+  --> CE("COVID-19 Events recherchieren - 05.08 ")
+	--> FB("Farbgebung definieren - 12.08")
+	
+	FB --> Chord("Chord diagram PoC - 24.08") --> MVP
+	FB --> Balken("Balkendiagramm PoC - 31.08") --> MVP
+	FB --> TL("Timeline PoC - 31.08") --> MVP
+	FB --> OB("Onboarding PoC - 31.08") --> MVP
 
-![image](https://user-images.githubusercontent.com/56262612/188677996-e5968ad2-d818-4e7e-8d13-559f8d7f65ec.png)
+
+	MVP("Minimal Viable Product fertig - 06.09")
+```
+
 
 
