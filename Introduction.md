@@ -13,41 +13,10 @@ Mit dem Projekt möchten wir die Learnings aus dem Modul **Visualisation** verti
 ## Related Work 
 
 
-## Must-Have Features
-Das zentrale Feature in unserem Projekt war insbesondere die visuelle Darstellung des Flugverhaltens der EU- und EUW-Länder in Zusammenhang mit der COVID-19 Pandemie. Die visuelle Darstellung besteht aus drei separaten Bausteinen Diese Bausteine werden jeweils als individuelle Features implementiert:  
-- **Die Darstellung des Flugverhaltens während der COVID-19 Pandemie aller EU- und EUW-Länder**\
-Das Flugverhalten der Länder soll durch ein Chord Diagramm visualisiert werden. Für eine erhöhte Übersichtlichkeit, sollte den einzelnen Ländern individuelle Farbtöne zugewiesen werden. Weitere Features wurde in [Tasks](https://github.com/finnge/vis-covid19-flights/wiki/Project-Plan-Documentation#tasks) erläutert.
-- **Die Darstellung der COVID-19 Fallzahlen in den jeweiligen Ländern**\
-Für die Darstellung der COVID-19 Fallzahlen sollen Balkendiagramme um das Chord Diagramm platziert werden. Ein Balken entspricht hierbei einem Land. Zudem sollen horizontale Gitternetzlinien zur besseren Orientierung implementiert werden.
-- **Eine Timeline, die zur Navigation zwischen den Zeiträumen dient**\
-Eine Timeline mit einem Range Slider stellt das letzte Must-Have Feature dar. Das Zeitintervall der Timeline spiegelt die Dauer der COVID-19 Pandemie wider und beinhaltet relevante Events während der Pandemie. Mit dem Slider sollen die Kalenderwochen interaktiv ausgewählt werden können, um so den das Chord-Diagramm des Flugverkehrs für einen bestimmten Zeitraum anzeigen lassen zu können.
-
-
-## Optional Features
-Ein Onboarding ist für unseren Projektkontext sinnvoll aber optional. Das Onboarding kann potenziell dabei helfen, ein komplexes Chord Diagramm mit mehreren Elementen schneller und besser zu verstehen. Dies würde durch eine interaktive Anleitung, die den Betrachter:innen Schritt für Schritt durch alle implementierten Elemente leitet und erklärt, realisiert werden.\
-![image](https://user-images.githubusercontent.com/56262612/188514233-da02e1e6-935f-4862-a92b-910d8b0ba9fd.png)
-
-(+ Tooltip beim Hovern)
-In Anbetracht der begrenzten Zeit ist sollte der Scope des Projekts festgelegt werden. 
-(+ Ein Land ausgewählt lassen über die Zeit -> geht nicht weil Chord Diar´granmm immer neu generiert wird)
-(+ Flugverbindung hervorheben lassen -> komplex)
-
 ## Project Schedule
-_Make sure that you plan your work so that you can avoid a big_
-_rush right before the final project deadline, and delegate different_
-_modules and responsibilities among your team members. Write_
-_your schedule in terms of weekly deadlines._
-
 
 ![image](https://user-images.githubusercontent.com/56262612/188328061-083639c4-7db4-4fe9-91d8-4ab8db78180b.png)
 
-
-
-
-## Implementation details // HELP ⚠️
-_List what tools/frameworks you used to implement your interactive_
-_visualisation. List the difficulties you encountered. List which of_
-_the desired features are implemented and which are missing._
 
 ## Work Breakdown Structure
 _(e.g. matrix) with a statement which project member did which_
