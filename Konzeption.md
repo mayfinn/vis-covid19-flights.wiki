@@ -13,10 +13,9 @@ Die Herausforderung unseres Designs war es vor allem, den Verlauf der Fallzahlen
 Quelle: openflights.org
 
 Hier stellte sich jedoch die Darstellung in Kombination mit den Inzidenzwerten über einen längeren Zeitraum als Hindernis dar. Über eine Karte war es schwierig, sowohl den Verlauf der COVID-19 Pandemie zu zeigen, als auch Cluttering zu vermeiden. Auch eine hohe Data Density und Data Ink Ratio war durch die Größe der Karte problematisch umzusetzen. \
-Mit weiterer Recherche erschien das Implementieren eines Chord Diagramms sinnvoll, welches häufig verwendet wird, um Ströme zwischen zwei Entitäten zu visualisieren. Nodes repräsentieren folglich die einzelnen Länder, und Arcs den Flugverkehr zwischen Land A und B. Das integrieren eines Balkendiagramms, welches sich entlang der Achse des Chord Diagramms zieht, kann zusätzlich die Inzidenz für das jeweilige Land anzeigen. Eine Timeline ermöglicht Interaktionen mit der visuellen Darstellung und die Abbildung des Verlaufs. \
+Mit weiterer Recherche erschien das Implementieren eines Chord Diagramms sinnvoll, welches häufig verwendet wird, um Ströme zwischen zwei Entitäten zu visualisieren. Nodes repräsentieren folglich die einzelnen Länder, und Arcs den Flugverkehr zwischen Land A und B. Das integrieren eines Balkendiagramms, welches sich entlang der Achse des Chord Diagramms zieht, kann zusätzlich die Inzidenz für das jeweilige Land anzeigen. Eine Timeline ermöglicht Interaktionen mit der visuellen Darstellung und die Abbildung des Verlaufs. 
 
 ![image](https://user-images.githubusercontent.com/56262612/188515235-4150f985-dc5d-438b-a247-c2b0f144f55e.png)
-
 Erste Skizze zur Visualisierung
 
 Um die einzelnen Ländern voneinander unterscheiden zu können, ordneten wir den Ländern Werte aus einer qualitativen Farbpalette (hue) zu. Sequenzielle und divergierende Farbskalen wurden vermieden, da die Länder nominale Werte darstellen und keiner Reihenfolge zuzuordnen sind und werden sollen.
