@@ -1,7 +1,7 @@
 
 ## Data
 
-Alle Quellen für die verwendeten Daten stammen aus dem Internet. Die Quellen wurden nach sorgfältiger Recherche mit möglichen Alternativdaten verglichen und für unseren Projektkontext abgewägt.
+Alle Quellen für die verwendeten Daten stammen aus dem Internet. Die Quellen wurden nach sorgfältiger Recherche mit möglichen Alternativdaten verglichen und für unseren Projektkontext abgewägt. Der entscheidende Punkt war vor allem die Bereitstellung der wöchentlichen Flugverkehrsdaten innerhalb der EU/EWR Länder. So kann die Entwicklung der COVID-19 Pandemie und ihre Auswirkungen auf den Flugverkehr in kleinen Zeitabständen repräsentativ visuell dargestellt werden.
 - Wieso haben wir uns für wöchentliche Daten entschieden? Wieso nur für Europa? Flug & COVID mussten passen
 - [COVID-19 Data](https://www.ecdc.europa.eu/en/publications-data/data-daily-new-cases-covid-19-eueea-country) “Data on the daily number of new reported COVID-19 cases and deaths by EU/EEA country”\
 Seit Beginn der Coronavirus-Pandemie hat das Epidemie-Informations-Team des ECDC die Zahl der COVID-19-Fälle und -Todesfälle auf der Grundlage von Berichten der Gesundheitsbehörden weltweit erfasst.
