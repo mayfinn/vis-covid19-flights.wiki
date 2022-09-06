@@ -11,9 +11,10 @@ Zum Anderen müssen die Corona-Inzidenzen der einzelnen EU-Länder vorhanden sei
 Mit dem Projekt möchten wir die Learnings aus dem Modul **Visualisation** vertiefen und erweitern. Erlernte Design Prinzipien und Kriterien sollen in einem selbstständigen Projekt angewandt und vertieft werden. Des Weiteren soll auch die Fähigkeit angeeignet werden, mehrere Daten und Visualisierungen in einer Darstellung miteinander zu vereinen.
 
 ## Related Work 
+![](https://pfaelzerontour.de/wp-content/uploads/2020/03/flightradar24-2048x1182.png)
 Eine Anwendung an die wir uns orientiert haben ist die App "Flightradar24". Mit der App können weltweite Flüge in Echtzeit auf einer Kartenansicht verfolgt werden. Einzelne Flugrouten können neben weiteren Informationen wie unter anderem zum Flugzeug, Flugplan, Geschwindigkeit und Höhe angezeigt werden. Diese App inspirierte und dazu, die vergangenen Auswirkungen der COVID-19 Pandemie auf das Flugverhalten visuell zu vermitteln indem insbesondere die Entwicklung der Fluganzahl zwischen einzelnen Ländern dargestellt wird. 
 
-![](https://pfaelzerontour.de/wp-content/uploads/2020/03/flightradar24-2048x1182.png)
+
 
 
 ## Project Schedule
