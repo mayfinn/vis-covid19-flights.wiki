@@ -22,11 +22,13 @@ Flugverhalten während der Corona Pandemie
 
 |   | Lining Bao | Finn Gedrath | Leonard Pelzer |
 | ------------- | ------------- |  ------------- |  ------------- |
-| Datenquellen suchen | Content Cell  |  Content Cell  |  Content Cell  |
-| Visualisierung skizzieren | Content Cell  |  Content Cell  |  Content Cell  |
-| Daten aggregieren | Content Cell  |  Content Cell  |  Content Cell  |
-| Definition der Farbgebung und Skalen | Content Cell  |  Content Cell  |  Content Cell  |
-| Implementation Chord Diagram  | Content Cell  |  Content Cell  |  Content Cell  |
-| Implementation Balkendiagramm | Content Cell  |  Content Cell  |  Content Cell  |
-| Implementation Timeline | Content Cell  |  Content Cell  |  Content Cell  |
-
+| Datenquellen suchen | 30%  |  30%  |  40%  |
+| Visualisierung skizzieren | 20%  |  40%  |  20%  |
+| Daten aggregieren | 10%   |  20%  |  70%  |
+| Recherche und Prototyping | 40%  |  20%  |  40%  |
+| Definition der Farbgebung und Skalen | 70%  |  10%  |  20%  |
+| Implementation Chord Diagram  | 20%  |  50%  |  30%  |
+| Implementation Balkendiagramm | 10%  |  70%  |  20%  |
+| Implementation Timeline | 20%  |  40%  |  40%  |
+| Implementation Onboarding| 10%  |  50%  |  40%  |
+| Dokumentation | 80%  |  10%  |  10%  |
