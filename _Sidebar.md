@@ -3,8 +3,8 @@
 
 **Project Plan Documentation**
 * [Introduction](https://github.com/finnge/vis-covid19-flights/wiki/Introduction)
-* [Data](https://github.com/finnge/vis-covid19-flights/wiki/Data)
 * [Conception](https://github.com/finnge/vis-covid19-flights/wiki/Konzeption)
+* [Data](https://github.com/finnge/vis-covid19-flights/wiki/Data)
 * [Implementation](https://github.com/finnge/vis-covid19-flights/wiki/Implementation)
 
 **Evaluation**
