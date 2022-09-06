@@ -10,7 +10,7 @@ Aufgrund von unzureichenden Daten mussten wir uns jedoch von dieser Projektidee 
 
 Die Herausforderung unseres Designs war es vor allem, den Verlauf der Fallzahlen während der COVID-19 Pandemie in Zusammenhang mit den Flugverkehrsdaten vieler Länder darzustellen. Unsere Initial Design-Ideen orientierten sich aufgrund der simplen Abbildung von Flugverkehrsdaten stark an die Kartendarstellung. Eine mögliche Visualisierung war demnach die Abbildung des Flugverkehrs über die Landkarte des europäischen Raumes:
 
-![image](https://user-images.githubusercontent.com/56262612/188678669-f5f1c0ac-4a9e-4c9e-a8f8-d38861552b9a.png)_Quelle: openflights.org_
+![image](https://user-images.githubusercontent.com/56262612/188678669-f5f1c0ac-4a9e-4c9e-a8f8-d38861552b9a.png)_ Quelle: [Link](openflights.org)_
 
 Hier stellte sich jedoch die Darstellung in Kombination mit den Inzidenzwerten über einen längeren Zeitraum als Hindernis dar. Über eine Karte war es schwierig, sowohl den Verlauf der COVID-19 Pandemie zu zeigen, als auch Cluttering zu vermeiden. Auch eine hohe Data Density und Data Ink Ratio war durch die Größe der Karte problematisch umzusetzen.
 
